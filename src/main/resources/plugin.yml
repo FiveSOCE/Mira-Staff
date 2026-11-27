@@ -1,7 +1,7 @@
 name: MiraStaff
 version: 0.1.2
 main: gg.mira.staff.MiraStaffPlugin
-api-version: '1.21'
+api-version: '1.18'
 author: FiveSOCE
 description: Staff mode, vanish, freeze, inspection and staff coordination for the Mira ecosystem.
 depend: [MiraCore]
