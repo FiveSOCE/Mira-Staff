@@ -57,7 +57,7 @@ public final class MiraStaffPlugin extends JavaPlugin implements Listener, TabEx
         }
 
         for (Player player : Bukkit.getOnlinePlayers()) applyVisibilityFor(player);
-        getLogger().info("MiraStaff v" + getPluginMeta().getVersion() + " enabled with " + frozen.size() + " persistent frozen player(s).");
+        getLogger().info("MiraStaff v" + getDescription().getVersion() + " enabled with " + frozen.size() + " persistent frozen player(s).");
     }
 
     @Override
