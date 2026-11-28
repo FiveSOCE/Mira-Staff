@@ -1,3 +1,8 @@
+# MiraStaff
+
+Staff mode, vanish, freeze, inspection and staff coordination for the Mira ecosystem.
+
+The sections below cover version-specific downloads, dependencies, commands, permissions and plugin features for the Mira server ecosystem.
 
 ## Downloads and compatibility
 
