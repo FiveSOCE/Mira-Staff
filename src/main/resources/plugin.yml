@@ -1,9 +1,10 @@
-name: MiraStaff
+name: ValkyriaStaff
+provides: [MiraStaff]
 version: 0.1.2
-main: gg.mira.staff.MiraStaffPlugin
+main: gg.valkyria.staff.ValkyriaStaffPlugin
 api-version: '1.21'
 author: FiveSOCE
-description: Staff mode, vanish, freeze, inspection and staff coordination for the Mira ecosystem.
+description: Staff mode, vanish, freeze, inspection and staff coordination for the Valkyria ecosystem.
 depend: [MiraCore]
 softdepend: [MiraPunishments, MiraReports, MiraFly]
 commands:
@@ -27,7 +28,7 @@ commands:
     description: Teleport to a player
     permission: mirastaff.teleport
   staffstatus:
-    description: Show a player's MiraStaff state
+    description: Show a player's ValkyriaStaff state
     usage: /staffstatus <player>
     permission: mirastaff.use
 permissions:
@@ -38,3 +39,38 @@ permissions:
   mirastaff.inspect: {default: op}
   mirastaff.chat: {default: op}
   mirastaff.teleport: {default: op}
+
+  valkyriastaff.use:
+    default: false
+    children:
+      mirastaff.use: true
+
+  valkyriastaff.vanish:
+    default: false
+    children:
+      mirastaff.vanish: true
+
+  valkyriastaff.vanish.see:
+    default: false
+    children:
+      mirastaff.vanish.see: true
+
+  valkyriastaff.freeze:
+    default: false
+    children:
+      mirastaff.freeze: true
+
+  valkyriastaff.inspect:
+    default: false
+    children:
+      mirastaff.inspect: true
+
+  valkyriastaff.chat:
+    default: false
+    children:
+      mirastaff.chat: true
+
+  valkyriastaff.teleport:
+    default: false
+    children:
+      mirastaff.teleport: true

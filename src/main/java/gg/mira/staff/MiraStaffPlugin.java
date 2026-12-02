@@ -24,8 +24,8 @@ import java.io.File;
 import java.io.IOException;
 import java.util.*;
 
-public final class MiraStaffPlugin extends JavaPlugin implements Listener, TabExecutor {
-    private static final String PREFIX = "&5&lMira &8>> &r";
+public class MiraStaffPlugin extends JavaPlugin implements Listener, TabExecutor {
+    private static final String PREFIX = "&5&lValkyria &8>> &r";
 
     private final Set<UUID> staffMode = new HashSet<>();
     private final Set<UUID> vanished = new HashSet<>();
@@ -57,7 +57,7 @@ public final class MiraStaffPlugin extends JavaPlugin implements Listener, TabEx
         }
 
         for (Player player : Bukkit.getOnlinePlayers()) applyVisibilityFor(player);
-        getLogger().info("MiraStaff v" + getPluginMeta().getVersion() + " enabled with " + frozen.size() + " persistent frozen player(s).");
+        getLogger().info("ValkyriaStaff v" + getPluginMeta().getVersion() + " enabled with " + frozen.size() + " persistent frozen player(s).");
     }
 
     @Override
@@ -105,7 +105,7 @@ public final class MiraStaffPlugin extends JavaPlugin implements Listener, TabEx
         } else {
             staffMode.add(id);
             enabled = true;
-            msg(player, "&aStaff mode enabled. &7Use /vanish, /inspect, /freeze and /stafftp. Flight remains controlled by MiraFly.");
+            msg(player, "&aStaff mode enabled. &7Use /vanish, /inspect, /freeze and /stafftp. Flight remains controlled by ValkyriaFly.");
         }
         emit(player, StaffStateChangeEvent.State.STAFF_MODE, enabled);
         audit(player, "STAFF_MODE", player.getUniqueId().toString(), Map.of("enabled", Boolean.toString(enabled)));
@@ -298,7 +298,7 @@ public final class MiraStaffPlugin extends JavaPlugin implements Listener, TabEx
         if (state == null || stateFile == null) return;
         state.set("frozen", frozen.stream().map(UUID::toString).sorted().toList());
         try { state.save(stateFile); }
-        catch (IOException ex) { getLogger().severe("Could not save MiraStaff state.yml: " + ex.getMessage()); }
+        catch (IOException ex) { getLogger().severe("Could not save ValkyriaStaff state.yml: " + ex.getMessage()); }
     }
 
     private void emit(Player player, StaffStateChangeEvent.State state, boolean enabled) {
