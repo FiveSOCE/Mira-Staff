@@ -7,9 +7,9 @@ Staff mode, vanish, freeze, inspection and staff coordination for the Mira ecosy
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
 | **Paper 1.18.2** | 17 | `MiraStaff_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Staff/releases/download/dev-1.18.2/MiraStaff_1.18.2.jar) |
-| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaStaff_1.21.11-26.3.jar` | [Build status](https://github.com/FiveSOCE/Valkyria-Staff/actions) |
+| **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaStaff_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-Staff/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaStaff_1.21.11-26.3.jar) |
 
-**Build status:** Modern rebrand CI and release verification pending. In-game testing remains outstanding.
+**Build status:** Modern build passed ([CI run 46871277033](https://github.com/FiveSOCE/Valkyria-Staff/actions/runs/46871277033)), source `f54f67b49d818b47151a9a6c9c822557ca69d131`. Published JAR SHA-256: `406e617440740649aa026d4462e136866c3ecfa111da277385d23e246e46eeec`. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
